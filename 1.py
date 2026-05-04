@@ -1,0 +1,1 @@
+print("Mx 500g of flour,10g yeast,300ml water in a bowl.\nknead the dough for 10 minutes.\nAdd 3g of salt") 
